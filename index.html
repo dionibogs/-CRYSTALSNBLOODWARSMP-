@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CRYSTALS AND BLOOD WAR SMP</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="particles" id="particles"></div>
+
+<div class="menu">
+    <h1>Play Multiplayer</h1>
+
+    <div class="server-item">
+        <img src="https://mc-heads.net/avatar/Steve" width="50">
+
+        <div>
+            <div>CRYSTALS AND BLOOD WAR SMP</div>
+            <div id="serverStatus">Checking...</div>
+            <div id="onlinePlayers"></div>
+        </div>
+
+        <div id="statusDot">⚪</div>
+    </div>
+
+    <button onclick="playClick(); copyIP()">Join Server</button>
+    <button onclick="playClick(); fetchServer()">Refresh</button>
+    <button onclick="playClick(); openFacebook()">Facebook Group</button>
+</div>
+
+<h2>Player Manager</h2>
+
+<div id="playerContainer"></div>
+
+<input id="nameInput" placeholder="Username">
+<select id="rankInput">
+<option>Admin</option>
+<option>Member</option>
+<option>Warrior</option>
+</select>
+
+<button onclick="playClick(); addPlayer()">Add Player</button>
+
+<script src="script.js"></script>
+</body>
+</html>

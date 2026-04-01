@@ -1,0 +1,49 @@
+body {
+    background: #1a0033;
+    color: white;
+    text-align: center;
+    font-family: monospace;
+}
+
+.menu {
+    background: black;
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid gray;
+}
+
+.server-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+button {
+    margin: 5px;
+    padding: 10px;
+}
+
+#statusDot {
+    font-size: 20px;
+}
+
+/* particles */
+.particles {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.particle {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    background: purple;
+    animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+    from { transform: translateY(100vh); }
+    to { transform: translateY(-10vh); }
+}
