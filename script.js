@@ -8,7 +8,7 @@ function playClick() {
 
 // ✅ YOUR FACEBOOK LINK ADDED
 function openFacebook() {
-    window.open("https://m.me/j/Abb-UAR6aCDOBAxa/?send_source=gc%3Acopy_invite_link_c", "_blank");
+    window.open("https://m.me/j/Abb-UAR6aCDOBAxa/?send_source=gc%3Acopy_invite_link_c");
 }
 
 // COPY IP
